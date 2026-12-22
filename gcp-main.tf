@@ -1,5 +1,5 @@
 resource "google_app_engine_application" "app" {
-  project     = "labdevopscloud8aso-alan"
+  project = var.project_id
   location_id = "us-central"
 }
 

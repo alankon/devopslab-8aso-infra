@@ -1,3 +1,7 @@
+variable "project_id" {
+  type = string
+}
+
 terraform {
   required_providers {
     google = {
@@ -10,9 +14,8 @@ terraform {
 # Configura o Provider Google Cloud com o Projeto
 provider "google" {
 
-  credentials = file("/home/alan3_0henrique/gpckey.json")
 
-  project = "labdevopscloud8aso-alan"
+  project = var.project_id
   region  = "us-east1"
   zone    = "us-east1-c"
 }

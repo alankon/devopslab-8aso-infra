@@ -1,3 +1,7 @@
+variable "project_id" {
+  type = string
+}
+
 terraform {
   required_providers {
     google = {
@@ -11,7 +15,7 @@ terraform {
 provider "google" {
 
 
-  project = "labdevopscloud8aso-alan"
+  project = var.project_id
   region  = "us-east1"
   zone    = "us-east1-c"
 }
